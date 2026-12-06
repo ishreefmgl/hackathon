@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+    
+       
+
+ <nav class="navbar md:navbar-expand bg-1">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="./images/logo.png" alt="Logo"></a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+     <form class="hstack gap-2" role="search">
+          <input class="form-control" type="search" placeholder="Search" aria-label="Search"/>
+          
+        </form>
+    <dialog class="drawer drawer-end" tabindex="-1" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body mb-2 md:mb-0">
+        <ul class="nav navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Health</a>
+          </li>
+           <li class="nav-item">
+            <a class="nav-link" href="#">Education</a>
+          </li>
+           <li class="nav-item">
+            <a class="nav-link" href="#">Bills and Top-ups</a>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+              Menu
+            </button>
+            <div class="menu">
+              <a class="menu-item" href="#">Action</a>
+              <a class="menu-item" href="#">Another action</a>
+              <hr class="menu-divider">
+              <a class="menu-item" href="#">Something else here</a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Help</a>
+          </li>
+        </ul>
+        <button class="btn" type="button">My Booking</button>
+        
+       
+      </div>
+    </dialog>
+  </div>
+</nav>
+    
+<section class="hero">
+  <div class="hero-left">
+    <span class="badge">🏠 Home Services • Verified Providers</span>
+    <h1>Ghar ki har service,<br><span>ab ek hi jagah.</span></h1>
+    <p>Plumber, Electrician, Cleaning aur AC Repair - sab verified experts ab aap ke area me. Profile dekhen, pasand karen aur book karen.</p>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search: Plumber, Electrician...">
+      <button>Search</button>
+    </div>
+
+    <div class="hero-stats">
+      <div><b>500+</b><span>Verified Providers</span></div>
+      <div><b>4.8 ⭐</b><span>Average Rating</span></div>
+      <div><b>1200+</b><span>Bookings Done</span></div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-img-box">
+      <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80" alt="Home Services">
+      <div class="float-card">✅ Available Today<br><small>30 min me response</small></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="providers">
+  <h2>Top Home Service Providers</h2>
+  <p>Profile par click karen, puri detail dekhen</p>
+
+  <div class="cards">
+
+
+    <article class="card">
+      <img class="p-img" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="Ahmed Khan">
+      <h3>Ahmed Khan</h3>
+      <p class="role">🔧 Plumber</p>
+      <p>⭐ 4.8 • 5 Years Exp</p>
+      <p>📍 Gulshan-e-Iqbal</p>
+      <p class="price">Rs. 800 - 1500</p>
+      <a href="#p1" class="btn">View Profile →</a>
+    </article>
+
+  
+    <article class="card">
+      <img class="p-img" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80" alt="Bilal Ahmed">
+      <h3>Bilal Ahmed</h3>
+      <p class="role">⚡ Electrician</p>
+      <p>⭐ 4.9 • 7 Years Exp</p>
+      <p>📍 North Nazimabad</p>
+      <p class="price">Rs. 1000 - 2000</p>
+      <a href="#p2" class="btn">View Profile →</a>
+    </article>
+
+    
+    <article class="card">
+      <img class="p-img" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="Fatima Noor">
+      <h3>Fatima Noor</h3>
+      <p class="role">🧹 Home Cleaning</p>
+      <p>⭐ 4.7 • 4 Years Exp</p>
+      <p>📍 Clifton</p>
+      <p class="price">Rs. 3000 - 6000</p>
+      <a href="#p3" class="btn">View Profile →</a>
+    </article>
+
+
+    <article class="card">
+      <img class="p-img" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80" alt="Usman Ali">
+      <h3>Usman Ali</h3>
+      <p class="role">❄️ AC Technician</p>
+      <p>⭐ 4.9 • 6 Years Exp</p>
+      <p>📍 Malir</p>
+      <p class="price">Rs. 1500 - 3000</p>
+      <a href="#p4" class="btn">View Profile →</a>
+    </article>
+
+  </div>
+</section>
+
+
+<div id="p1" class="modal">
+  <div class="modal-box">
+    <a href="#" class="close">✕</a>
+    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="Ahmed">
+    <h2>Ahmed Khan - Plumber</h2>
+    <p>⭐ 4.8 (124 Reviews) • 5 Years Experience</p>
+    <p><b>Skills:</b> Leakage, Bathroom Fitting, Tank Cleaning</p>
+    <p><b>Area:</b> Gulshan-e-Iqbal, North Nazimabad</p>
+    <p><b>Price:</b> Rs. 800 - 1500 • <b>Timing:</b> 9 AM - 9 PM</p>
+    <p><b>About:</b> 5 saal se ghar ka tamam plumbing kaam kar raha hun. Kaam ki guarantee ke sath.</p>
+    <a href="#" class="btn1">Book Now →</a>
+  </div>
+</div>
+
+
+<div id="p2" class="modal">
+  <div class="modal-box">
+    <a href="#" class="close">✕</a>
+    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80" alt="Bilal">
+    <h2>Bilal Ahmed - Electrician</h2>
+    <p>⭐ 4.9 (210 Reviews) • 7 Years Experience</p>
+    <p><b>Skills:</b> Wiring, Fans, UPS, Switch Board</p>
+    <p><b>Area:</b> North Nazimabad, Liaquatabad</p>
+    <p><b>Price:</b> Rs. 1000 - 2000 • <b>Timing:</b> 10 AM - 10 PM</p>
+    <p><b>About:</b> Complete home wiring aur electric fault ka expert. Safe aur saaf kaam.</p>
+    <a href="#" class="btn1">Book Now →</a>
+  </div>
+</div>
+
+
+<div id="p3" class="modal">
+  <div class="modal-box">
+    <a href="#" class="close">✕</a>
+    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="Fatima">
+    <h2>Fatima Noor - Cleaning Expert</h2>
+    <p>⭐ 4.7 (89 Reviews) • 4 Years Experience</p>
+    <p><b>Skills:</b> Deep Cleaning, Sofa Wash, Carpet Wash</p>
+    <p><b>Area:</b> Clifton, Gulshan-e-Iqbal</p>
+    <p><b>Price:</b> Rs. 3000 - 6000 • <b>Timing:</b> 9 AM - 6 PM</p>
+    <p><b>About:</b> Professional team ke sath full home deep cleaning karti hun.</p>
+    <a href="#" class="btn1">Book Now →</a>
+  </div>
+</div>
+
+
+<div id="p4" class="modal">
+  <div class="modal-box">
+    <a href="#" class="close">✕</a>
+    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80" alt="Usman">
+    <h2>Usman Ali - AC Technician</h2>
+    <p>⭐ 4.9 (156 Reviews) • 6 Years Experience</p>
+    <p><b>Skills:</b> AC Service, Gas Refill, Installation</p>
+    <p><b>Area:</b> Malir, Gulshan-e-Iqbal</p>
+    <p><b>Price:</b> Rs. 1500 - 3000 • <b>Timing:</b> 9 AM - 9 PM</p>
+    <p><b>About:</b> Split aur Window AC ka tamam kaam, 1 month service warranty ke sath.</p>
+    <a href="#" class="btn1">Book Now →</a>
+  </div>
+</div>
+
+
+
+<footer>
+        <p>© 2026 MySite. All Rights Reserved | Made for Hackathon</p>
+    </footer>
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+    
+</body>
+</html>
